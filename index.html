@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="mr" data-lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="meta_title">Shri Palasiddha Swami Math</title>
+<meta name="description" content="" data-i18n-meta="meta_desc">
+<meta name="theme-color" content="#C1440E">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Shri Palasiddha Swami Math, Sakharkherda">
+<meta property="og:description" content="A Sacred Spiritual Center of the Veerashaiva Tradition - Sakharkherda, Buldhana, Maharashtra">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="mr_IN">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shri Palasiddha Swami Math, Sakharkherda">
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PlaceOfWorship",
+  "name": "Shri Palasiddha Swami Math",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Sakharkherda, Taluka Sindkhed Raja",
+    "addressRegion": "Maharashtra",
+    "addressCountry": "IN"
+  },
+  "telephone": "+91-8793351008"
+}
+</script>
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2245%22 fill=%22%23C1440E%22/></svg>">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Bootstrap 5 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ Page Loader ============ -->
+<div class="page-loader" id="pageLoader">
+  <div class="loader-emblem"></div>
+  <p>श्री पलसिद्धस्वामी मठ...</p>
+</div>
+
+<a href="#main-content" class="skip-link" data-i18n="skip">Skip to main content</a>
+
+<!-- ============ Top Utility Bar ============ -->
+<div class="topbar py-2">
+  <div class="container d-flex justify-content-between align-items-center flex-wrap gap-2">
+    <div class="d-flex align-items-center flex-wrap">
+      <span class="d-none d-md-inline"><i class="bi bi-telephone-fill me-1"></i><a href="tel:+918793351008">+91 87933 51008</a></span>
+      <span class="divider d-none d-md-inline">|</span>
+      <span class="d-none d-lg-inline"><i class="bi bi-envelope-fill me-1"></i><a href="mailto:info@palasiddhaswamimath.org">info@palasiddhaswamimath.org</a></span>
+      <span class="divider d-none d-lg-inline">|</span>
+      <span><i class="bi bi-geo-alt-fill me-1"></i><span data-i18n="topbar_location">Sakharkherda, Buldhana</span></span>
+    </div>
+    <div class="d-flex align-items-center topbar-right">
+      <div class="lang-dropdown me-3">
+        <button class="lang-toggle-btn" id="langToggleBtn" type="button" aria-haspopup="true" aria-expanded="false">
+          <span id="currentLangLabel">मराठी</span> <i class="bi bi-chevron-down" style="font-size:.65rem;"></i>
+        </button>
+        <div class="lang-menu" id="langMenu" role="menu">
+          <button type="button" data-setlang="en" role="menuitem">English</button>
+          <button type="button" data-setlang="mr" role="menuitem" class="active">Marathi</button>
+        </div>
+      </div>
+      <button class="font-size-btn" data-fontscale-btn="base" title="Reset font size">A-</button>
+      <button class="font-size-btn" data-fontscale-btn="lg" title="Increase font size">A</button>
+      <button class="font-size-btn" data-fontscale-btn="xl" title="Largest font size">A+</button>
+      <button class="font-size-btn ms-2" id="darkModeToggle" title="Toggle dark mode"><i class="bi bi-moon-stars"></i></button>
+      <a href="https://facebook.com" target="_blank" rel="noopener" class="ms-3 d-none d-sm-inline" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+      <a href="https://youtube.com" target="_blank" rel="noopener" class="ms-2 d-none d-sm-inline" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="ms-2 d-none d-sm-inline" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ Main Navigation ============ -->
+<nav class="navbar navbar-expand-lg navbar-main" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand navbar-brand-custom" href="#home">
+      <div class="brand-emblem"><i class="bi bi-flower1"></i></div>
+      <span>
+        <span class="brand-text-mr">पलसिद्धस्वामी मठ</span>
+        <span class="brand-text-en">Sakharkherda</span>
+      </span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavCollapse" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNavCollapse">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link active" href="#home" data-i18n="nav_home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav_about">About Math</a></li>
+        <li class="nav-item"><a class="nav-link" href="#history" data-i18n="nav_history">History</a></li>
+        <li class="nav-item"><a class="nav-link" href="#maharaj" data-i18n="nav_maharaj">Palasiddha Maharaj</a></li>
+        <li class="nav-item"><a class="nav-link" href="#temple" data-i18n="nav_temple">Temple & Architecture</a></li>
+        <li class="nav-item"><a class="nav-link" href="#festivals" data-i18n="nav_festivals">Festivals</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#pilgrim" data-i18n="nav_pilgrim">Pilgrim Info</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav_contact">Contact</a></li>
+        <li class="nav-item ms-lg-2"><a class="btn btn-donate-nav" href="#contact" data-i18n="donate_btn">Donate</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main id="main-content">
+
+<!-- ============ Hero ============ -->
+<section class="hero" id="home">
+  <div class="hero-slide active" style="background:linear-gradient(135deg,#C1440E,#3B2417);"></div>
+  <div class="hero-slide" style="background:linear-gradient(135deg,#8F310A,#5A3A26);"></div>
+  <div class="hero-slide" style="background:linear-gradient(135deg,#C89B3C,#3B2417);"></div>
+  <div class="hero-slide" style="background:linear-gradient(135deg,#5A3A26,#C1440E);"></div>
+  <div class="hero-slide" style="background:linear-gradient(135deg,#3B2417,#C89B3C);"></div>
+
+  <div class="container hero-content">
+    <div class="row">
+      <div class="col-lg-8">
+        <div class="hero-eyebrow" data-i18n="veerashaiva_eyebrow">TRADITION</div>
+        <h1 class="hero-title" data-i18n="hero_title">Shri Palasiddha Swami Math, Sakharkherda</h1>
+        <p class="hero-subtitle" data-i18n="hero_sub">A Sacred Spiritual Center of the Veerashaiva Tradition</p>
+        <div class="hero-btns d-flex gap-3 mt-4 flex-wrap">
+          <a href="#history" class="btn" style="background:var(--gold);color:#3B2417;" data-i18n="hero_btn1">Read History</a>
+          <a href="#temple" class="btn btn-outline-light" data-i18n="hero_btn2">Visit Temple</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-dots">
+    <button class="active" aria-label="Slide 1"></button>
+    <button aria-label="Slide 2"></button>
+    <button aria-label="Slide 3"></button>
+    <button aria-label="Slide 4"></button>
+    <button aria-label="Slide 5"></button>
+  </div>
+</section>
+
+<div class="arch-divider"><svg viewBox="0 0 1200 34" preserveAspectRatio="none"><path d="M0,0 L1200,0 L1200,18 Q1100,34 1000,18 Q900,2 800,18 Q700,34 600,18 Q500,2 400,18 Q300,34 200,18 Q100,2 0,18 Z" fill="#FBF3E7"></path></svg></div>
+
+<!-- ============ About ============ -->
+<section class="section-pad" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 reveal">
+        <div class="media-block" style="min-height:380px;">
+          <div>
+            <i class="bi bi-bank2"></i>
+            <span data-i18n="about_eyebrow">About The Math</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal">
+        <div class="eyebrow" data-i18n="about_eyebrow">About The Math</div>
+        <h2 class="section-title" data-i18n="about_title">Introducing Shri Palasiddha Swami Math</h2>
+        <p data-i18n="about_p1">...</p>
+        <p data-i18n="about_p2">...</p>
+        <ul class="about-points list-unstyled mt-3">
+          <li><i class="bi bi-check-circle-fill"></i><span data-i18n="about_point1">Spiritual Significance</span></li>
+          <li><i class="bi bi-check-circle-fill"></i><span data-i18n="about_point2">Veerashaiva Tradition</span></li>
+          <li><i class="bi bi-check-circle-fill"></i><span data-i18n="about_point3">Ujjayini Peeth Connection</span></li>
+          <li><i class="bi bi-check-circle-fill"></i><span data-i18n="about_point4">Government Recognised Pilgrimage Site</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Counters ============ -->
+<section class="counters py-5">
+  <div class="container">
+    <div class="row text-center g-4">
+      <div class="col-6 col-lg-3"><div class="counter-item"><div class="counter-num" data-count="950" data-suffix="+">0</div><div class="counter-label" data-i18n="counter1_label">Years of Heritage</div></div></div>
+      <div class="col-6 col-lg-3"><div class="counter-item"><div class="counter-num" data-count="5">0</div><div class="counter-label" data-i18n="counter2_label">Panch Peetha Tradition</div></div></div>
+      <div class="col-6 col-lg-3"><div class="counter-item"><div class="counter-num" data-count="50000" data-suffix="+">0</div><div class="counter-label" data-i18n="counter3_label">Annual Pilgrims</div></div></div>
+      <div class="col-6 col-lg-3"><div class="counter-item"><div class="counter-num" data-count="365">0</div><div class="counter-label" data-i18n="counter4_label">Days of Service</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Palasiddha Maharaj ============ -->
+<section class="section-pad bg-cream-deep" id="maharaj">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="eyebrow justify-content-center" data-i18n="maharaj_eyebrow">Biography</div>
+      <h2 class="section-title" data-i18n="maharaj_title">Shri Palasiddha Maharaj</h2>
+    </div>
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-5 reveal">
+        <div class="media-block gold" style="min-height:420px;">
+          <div><i class="bi bi-person-circle"></i><span data-i18n="maharaj_title">Shri Palasiddha Maharaj</span></div>
+        </div>
+      </div>
+      <div class="col-lg-7 reveal">
+        <p data-i18n="maharaj_p1">...</p>
+        <p data-i18n="maharaj_p2">...</p>
+        <p data-i18n="maharaj_p3">...</p>
+        <div class="va-timeline mt-4">
+          <div class="va-timeline-item"><h6 data-i18n="timeline_t1">Life Journey</h6></div>
+          <div class="va-timeline-item"><h6 data-i18n="timeline_t2">Spiritual Teachings</h6></div>
+          <div class="va-timeline-item"><h6 data-i18n="timeline_t3">Travels Across India</h6></div>
+          <div class="va-timeline-item"><h6 data-i18n="timeline_t4">Drought Miracle</h6></div>
+          <div class="va-timeline-item"><h6 data-i18n="timeline_t5">Establishment of Ujjayini Peeth</h6></div>
+          <div class="va-timeline-item"><h6 data-i18n="timeline_t6">Arrival at Khetakpur</h6></div>
+          <div class="va-timeline-item"><h6 data-i18n="timeline_t7">Sanjeevan Samadhi</h6></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Historical Timeline (horizontal) ============ -->
+<section class="section-pad" id="history">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="eyebrow justify-content-center" data-i18n="history_eyebrow">Historical Timeline</div>
+      <h2 class="section-title" data-i18n="history_title">History of the Math</h2>
+    </div>
+    <div class="hist-track reveal">
+      <div class="hist-card"><div class="year" data-i18n="hist1_year">1058 CE</div><p class="mb-0 mt-2" data-i18n="hist1_text">...</p></div>
+      <div class="hist-card"><div class="year" data-i18n="hist2_year">Formation</div><p class="mb-0 mt-2" data-i18n="hist2_text">...</p></div>
+      <div class="hist-card"><div class="year" data-i18n="hist3_year">Lineage</div><p class="mb-0 mt-2" data-i18n="hist3_text">...</p></div>
+      <div class="hist-card"><div class="year" data-i18n="hist4_year">Expansion</div><p class="mb-0 mt-2" data-i18n="hist4_text">...</p></div>
+      <div class="hist-card"><div class="year" data-i18n="hist5_year">Recognition</div><p class="mb-0 mt-2" data-i18n="hist5_text">...</p></div>
+      <div class="hist-card"><div class="year" data-i18n="hist6_year">Modern Era</div><p class="mb-0 mt-2" data-i18n="hist6_text">...</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Veerashaiva Tradition ============ -->
+<section class="section-pad bg-brown" id="veerashaiva">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="eyebrow justify-content-center" data-i18n="veerashaiva_eyebrow">Tradition</div>
+      <h2 class="section-title" data-i18n="veerashaiva_title">Veerashaiva Tradition & The Panch Peethas</h2>
+      <p class="mx-auto" style="max-width:760px;color:#EFE2CE;" data-i18n="veerashaiva_p1">...</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-6 col-lg">
+        <div class="peeth-card"><div class="peeth-icon"><i class="bi bi-gem"></i></div><h6 data-i18n="peeth1">Rambhapuri Peeth</h6></div>
+      </div>
+      <div class="col-6 col-lg">
+        <div class="peeth-card"><div class="peeth-icon"><i class="bi bi-gem"></i></div><h6 data-i18n="peeth2">Ujjayini Peeth</h6></div>
+      </div>
+      <div class="col-6 col-lg">
+        <div class="peeth-card"><div class="peeth-icon"><i class="bi bi-gem"></i></div><h6 data-i18n="peeth3">Srisaila Peeth</h6></div>
+      </div>
+      <div class="col-6 col-lg">
+        <div class="peeth-card"><div class="peeth-icon"><i class="bi bi-gem"></i></div><h6 data-i18n="peeth4">Kashi Peeth</h6></div>
+      </div>
+      <div class="col-6 col-lg">
+        <div class="peeth-card"><div class="peeth-icon"><i class="bi bi-gem"></i></div><h6 data-i18n="peeth5">Setu Peeth</h6></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Temple Architecture ============ -->
+<section class="section-pad" id="temple">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="eyebrow justify-content-center" data-i18n="temple_eyebrow">Architecture</div>
+      <h2 class="section-title" data-i18n="temple_title">Temple & Architecture</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="temple-card card">
+          <div class="media-block" style="min-height:160px;margin:1rem;border-radius:10px;"><i class="bi bi-archway"></i></div>
+          <div class="card-body">
+            <h5 data-i18n="temple_entrance_t">Main Entrance</h5>
+            <p class="mb-0 small" data-i18n="temple_entrance_d">...</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="temple-card card">
+          <div class="media-block alt" style="min-height:160px;margin:1rem;border-radius:10px;"><i class="bi bi-tree"></i></div>
+          <div class="card-body">
+            <h5 data-i18n="temple_courtyard_t">Courtyard</h5>
+            <p class="mb-0 small" data-i18n="temple_courtyard_d">...</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="temple-card card">
+          <div class="media-block gold" style="min-height:160px;margin:1rem;border-radius:10px;"><i class="bi bi-gem"></i></div>
+          <div class="card-body">
+            <h5 data-i18n="temple_sanctum_t">Main Sanctum</h5>
+            <p class="mb-0 small" data-i18n="temple_sanctum_d">...</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="temple-card card">
+          <div class="media-block" style="min-height:160px;margin:1rem;border-radius:10px;"><i class="bi bi-flower1"></i></div>
+          <div class="card-body">
+            <h5 data-i18n="temple_samadhi_t">Samadhi Mandir</h5>
+            <p class="mb-0 small" data-i18n="temple_samadhi_d">...</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="temple-card card">
+          <div class="media-block alt" style="min-height:160px;margin:1rem;border-radius:10px;"><i class="bi bi-droplet"></i></div>
+          <div class="card-body">
+            <h5 data-i18n="temple_well_t">Ancient Well</h5>
+            <p class="mb-0 small" data-i18n="temple_well_d">...</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="temple-card card">
+          <div class="media-block gold" style="min-height:160px;margin:1rem;border-radius:10px;"><i class="bi bi-building"></i></div>
+          <div class="card-body">
+            <h5 data-i18n="temple_sabha_t">Sabha Mandap</h5>
+            <p class="mb-0 small" data-i18n="temple_sabha_d">...</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Divine Leelas ============ -->
+<section class="section-pad bg-cream-deep" id="leelas">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="eyebrow justify-content-center" data-i18n="leelas_eyebrow">Divine Leelas</div>
+      <h2 class="section-title" data-i18n="leelas_title">Divine Leelas of Maharaj</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="leela-card card h-100">
+          <div class="media-block" style="min-height:150px;margin:1rem;border-radius:10px;"><i class="bi bi-cloud-rain-heavy"></i></div>
+          <div class="card-body"><h5 data-i18n="leela1_t">Drought Relief</h5><p class="small mb-0" data-i18n="leela1_d">...</p></div>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="leela-card card h-100">
+          <div class="media-block gold" style="min-height:150px;margin:1rem;border-radius:10px;"><i class="bi bi-shield-fill-check"></i></div>
+          <div class="card-body"><h5 data-i18n="leela2_t">Protection of Devotees</h5><p class="small mb-0" data-i18n="leela2_d">...</p></div>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="leela-card card h-100">
+          <div class="media-block alt" style="min-height:150px;margin:1rem;border-radius:10px;"><i class="bi bi-stars"></i></div>
+          <div class="card-body"><h5 data-i18n="leela3_t">Fulfilment of Wishes</h5><p class="small mb-0" data-i18n="leela3_d">...</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Daily Schedule ============ -->
+<section class="section-pad" id="schedule">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5 reveal">
+        <div class="eyebrow" data-i18n="schedule_eyebrow">Daily Routine</div>
+        <h2 class="section-title" data-i18n="schedule_title">Daily Schedule</h2>
+        <div class="media-block alt mt-3" style="min-height:220px;"><i class="bi bi-clock-history"></i></div>
+      </div>
+      <div class="col-lg-7 reveal">
+        <ul class="schedule-list">
+          <li><span data-i18n="sch1_t">Temple Opens</span><span class="time">5:00 AM</span></li>
+          <li><span data-i18n="sch2_t">Morning Worship</span><span class="time">6:00 AM</span></li>
+          <li><span data-i18n="sch3_t">Abhishek</span><span class="time">7:30 AM</span></li>
+          <li><span data-i18n="sch4_t">Mahapuja</span><span class="time">11:00 AM</span></li>
+          <li><span data-i18n="sch5_t">Afternoon Aarti</span><span class="time">4:00 PM</span></li>
+          <li><span data-i18n="sch6_t">Evening Aarti</span><span class="time">7:00 PM</span></li>
+          <li><span data-i18n="sch7_t">Night Closing Ceremony</span><span class="time">9:00 PM</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Festivals ============ -->
+<section class="section-pad bg-cream-deep" id="festivals">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="eyebrow justify-content-center" data-i18n="festivals_eyebrow">Festivals</div>
+      <h2 class="section-title" data-i18n="festivals_title">Major Festivals & Events</h2>
+    </div>
+    <div class="fest-main-banner mb-4 reveal">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <h3 data-i18n="fest_main_t">Shravan Vadya Tritiya Mahotsav</h3>
+          <p class="mb-0" data-i18n="fest_main_d">...</p>
+        </div>
+        <div class="col-lg-4">
+          <div class="countdown-static">
+            <div class="countdown-box"><span class="num">45</span><span class="lbl">Days</span></div>
+            <div class="countdown-box"><span class="num">12</span><span class="lbl">Hrs</span></div>
+            <div class="countdown-box"><span class="num">30</span><span class="lbl">Min</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal"><div class="fest-card"><h6 data-i18n="fest1_t">Guru Purnima</h6></div></div>
+      <div class="col-md-4 reveal"><div class="fest-card"><h6 data-i18n="fest2_t">Mahashivratri</h6></div></div>
+      <div class="col-md-4 reveal"><div class="fest-card"><h6 data-i18n="fest3_t">Lingayat Community Gathering</h6></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Gallery ============ -->
+<section class="section-pad" id="gallery">
+  <div class="container">
+    <div class="text-center mb-4 reveal">
+      <div class="eyebrow justify-content-center" data-i18n="gallery_eyebrow">Gallery</div>
+      <h2 class="section-title" data-i18n="gallery_title">Photo Gallery</h2>
+    </div>
+    <div class="gallery-filter text-center mb-4 reveal">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="temple" data-i18n="gal_cat1">Temple</button>
+      <button data-filter="samadhi" data-i18n="gal_cat2">Samadhi</button>
+      <button data-filter="festivals" data-i18n="gal_cat3">Festivals</button>
+      <button data-filter="architecture" data-i18n="gal_cat4">Architecture</button>
+      <button data-filter="historical" data-i18n="gal_cat5">Historical</button>
+    </div>
+    <div class="row g-3">
+      <div class="col-6 col-md-4 gallery-item" data-category="temple" data-label="Temple View 1"><div class="media-block"><i class="bi bi-image"></i></div></div>
+      <div class="col-6 col-md-4 gallery-item" data-category="samadhi" data-label="Samadhi Mandir"><div class="media-block gold"><i class="bi bi-image"></i></div></div>
+      <div class="col-6 col-md-4 gallery-item" data-category="festivals" data-label="Festival Celebration"><div class="media-block alt"><i class="bi bi-image"></i></div></div>
+      <div class="col-6 col-md-4 gallery-item" data-category="architecture" data-label="Architecture Detail"><div class="media-block"><i class="bi bi-image"></i></div></div>
+      <div class="col-6 col-md-4 gallery-item" data-category="historical" data-label="Historical Photo"><div class="media-block gold"><i class="bi bi-image"></i></div></div>
+      <div class="col-6 col-md-4 gallery-item" data-category="temple" data-label="Temple Courtyard"><div class="media-block alt"><i class="bi bi-image"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Pilgrim Information ============ -->
+<section class="section-pad bg-cream-deep" id="pilgrim">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="eyebrow justify-content-center" data-i18n="pilgrim_eyebrow">Pilgrim Information</div>
+      <h2 class="section-title" data-i18n="pilgrim_title">Information for Pilgrims</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="info-card"><i class="bi bi-signpost-2"></i><h6 data-i18n="dist_t">Distance</h6>
+          <ul><li data-i18n="dist1">Sindkhed Raja - 53 KM</li><li data-i18n="dist2">Buldhana - 55 KM</li></ul>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="info-card"><i class="bi bi-bus-front"></i><h6 data-i18n="transport_t">Transport</h6>
+          <ul><li data-i18n="transport1">MSRTC Bus Services</li><li data-i18n="transport2">Private Vehicles</li></ul>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="info-card"><i class="bi bi-house-heart"></i><h6 data-i18n="facility_t">Facilities</h6>
+          <ul>
+            <li data-i18n="facility1">Accommodation</li>
+            <li data-i18n="facility2">Breakfast & Meals</li>
+            <li data-i18n="facility3">Drinking Water</li>
+            <li data-i18n="facility4">Parking</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ News & Announcements ============ -->
+<section class="section-pad" id="news">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="eyebrow justify-content-center" data-i18n="news_eyebrow">Notice Board</div>
+      <h2 class="section-title" data-i18n="news_title">News & Announcements</h2>
+    </div>
+    <div class="row g-3">
+      <div class="col-lg-4 reveal">
+        <div class="news-card">
+          <div class="news-date-box"><span>21</span><small>JUN</small></div>
+          <div>
+            <h6 class="mb-1" data-i18n="news1_t">Shravan Mahotsav Notice</h6>
+            <p class="small mb-2" data-i18n="news1_d">...</p>
+            <a href="#" class="small fw-bold"><i class="bi bi-file-earmark-pdf"></i> <span data-i18n="news_download">Download PDF</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 reveal">
+        <div class="news-card">
+          <div class="news-date-box"><span>10</span><small>JUN</small></div>
+          <div>
+            <h6 class="mb-1" data-i18n="news2_t">Religious Event Notice</h6>
+            <p class="small mb-2" data-i18n="news2_d">...</p>
+            <a href="#" class="small fw-bold"><i class="bi bi-file-earmark-pdf"></i> <span data-i18n="news_download">Download PDF</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 reveal">
+        <div class="news-card">
+          <div class="news-date-box"><span>02</span><small>JUN</small></div>
+          <div>
+            <h6 class="mb-1" data-i18n="news3_t">Public Notice</h6>
+            <p class="small mb-2" data-i18n="news3_d">...</p>
+            <a href="#" class="small fw-bold"><i class="bi bi-file-earmark-pdf"></i> <span data-i18n="news_download">Download PDF</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Spiritual Quotes ============ -->
+<section class="section-pad quotes-section" id="quotes">
+  <div class="container text-center">
+    <div class="eyebrow justify-content-center" data-i18n="quotes_eyebrow">Words of Wisdom</div>
+    <h2 class="section-title" data-i18n="quotes_title">Spiritual Quotes</h2>
+    <div class="quote-slide active"><p class="quote-text" data-i18n="quote1">Quote 1</p></div>
+    <div class="quote-slide"><p class="quote-text" data-i18n="quote2">Quote 2</p></div>
+    <div class="quote-slide"><p class="quote-text" data-i18n="quote3">Quote 3</p></div>
+  </div>
+</section>
+
+<!-- ============ Virtual Tour ============ -->
+<section class="section-pad" id="tour">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 reveal">
+        <div class="eyebrow" data-i18n="tour_eyebrow">Virtual Darshan</div>
+        <h2 class="section-title" data-i18n="tour_title">Virtual Tour</h2>
+        <p data-i18n="tour_text">...</p>
+      </div>
+      <div class="col-lg-6 reveal">
+        <div class="ratio ratio-16x9" style="border-radius:var(--radius-arch);overflow:hidden;box-shadow:var(--shadow-soft);">
+          <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Virtual Tour" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Testimonials ============ -->
+<section class="section-pad bg-cream-deep" id="testimonials">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="eyebrow justify-content-center" data-i18n="testimonials_eyebrow">Devotee Experiences</div>
+      <h2 class="section-title" data-i18n="testimonials_title">What Devotees Say</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="testimonial-card card h-100 p-4">
+          <i class="bi bi-quote fs-2" style="color:var(--gold);"></i>
+          <p data-i18n="test1_text">...</p>
+          <p class="fw-bold mb-0" data-i18n="test1_name">- Devotee</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="testimonial-card card h-100 p-4">
+          <i class="bi bi-quote fs-2" style="color:var(--gold);"></i>
+          <p data-i18n="test2_text">...</p>
+          <p class="fw-bold mb-0" data-i18n="test2_name">- Devotee</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="testimonial-card card h-100 p-4">
+          <i class="bi bi-quote fs-2" style="color:var(--gold);"></i>
+          <p data-i18n="test3_text">...</p>
+          <p class="fw-bold mb-0" data-i18n="test3_name">- Devotee</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section-pad" id="faq">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="eyebrow justify-content-center" data-i18n="faq_eyebrow">FAQs</div>
+      <h2 class="section-title" data-i18n="faq_title">Frequently Asked Questions</h2>
+    </div>
+    <div class="accordion reveal" id="faqAccordion" style="max-width:780px;margin:0 auto;">
+      <div class="accordion-item">
+        <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1"><span data-i18n="faq1_q">Q1</span></button></h2>
+        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body" data-i18n="faq1_a">A1</div></div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2"><span data-i18n="faq2_q">Q2</span></button></h2>
+        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body" data-i18n="faq2_a">A2</div></div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3"><span data-i18n="faq3_q">Q3</span></button></h2>
+        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body" data-i18n="faq3_a">A3</div></div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4"><span data-i18n="faq4_q">Q4</span></button></h2>
+        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body" data-i18n="faq4_a">A4</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Contact ============ -->
+<section class="section-pad bg-cream-deep" id="contact">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="eyebrow justify-content-center" data-i18n="contact_eyebrow">Contact</div>
+      <h2 class="section-title" data-i18n="contact_title">Get In Touch</h2>
+    </div>
+    <div class="row g-5">
+      <div class="col-lg-5 reveal">
+        <div class="contact-info-item">
+          <i class="bi bi-geo-alt-fill"></i>
+          <div><h6 data-i18n="contact_address_t">Address</h6><p class="mb-0">Shri Palasiddha Swami Math, Sakharkherda,<br>Taluka Sindkhed Raja, District Buldhana, Maharashtra</p></div>
+        </div>
+        <div class="contact-info-item">
+          <i class="bi bi-person-fill"></i>
+          <div><h6 data-i18n="contact_manager_t">Manager</h6><p class="mb-0">Tanaji Gundappa</p></div>
+        </div>
+        <div class="contact-info-item">
+          <i class="bi bi-telephone-fill"></i>
+          <div><h6 data-i18n="contact_phone_t">Phone</h6><p class="mb-0"><a href="tel:+918793351008">8793351008</a><br><a href="tel:+919421087377">9421087377</a></p></div>
+        </div>
+        <div class="map-frame mt-4">
+          <div class="ratio ratio-4x3">
+            <iframe src="https://www.google.com/maps?q=Sindkhed+Raja,+Buldhana,+Maharashtra&output=embed" title="Google Map" loading="lazy" style="border:0;"></iframe>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7 reveal">
+        <h5 class="mb-3" data-i18n="contact_form_t">Contact Form</h5>
+        <div class="alert alert-success d-none" id="formAlert" role="alert">Thank you! Your message has been noted.</div>
+        <form id="contactForm">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <input type="text" class="form-control" required data-i18n-placeholder="form_name" placeholder="Your Name">
+            </div>
+            <div class="col-md-6">
+              <input type="email" class="form-control" required data-i18n-placeholder="form_email" placeholder="Email Address">
+            </div>
+            <div class="col-md-6">
+              <input type="tel" class="form-control" data-i18n-placeholder="form_phone" placeholder="Mobile Number">
+            </div>
+            <div class="col-md-6">
+              <input type="text" class="form-control" data-i18n-placeholder="contact_address_t" placeholder="Address">
+            </div>
+            <div class="col-12">
+              <textarea class="form-control" rows="4" required data-i18n-placeholder="form_msg" placeholder="Your Message"></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn" style="background:var(--saffron);color:#fff;border-radius:30px;padding:.6rem 2rem;font-weight:700;" data-i18n="form_submit">Send Message</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ Footer ============ -->
+<footer class="site-footer pt-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="navbar-brand-custom mb-3">
+          <div class="brand-emblem"><i class="bi bi-flower1"></i></div>
+          <span class="text-white fw-bold">श्री पलसिद्धस्वामी मठ</span>
+        </div>
+        <p class="small" data-i18n="footer_about">...</p>
+        <div class="social-icons mt-3">
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://wa.me/918793351008" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h6 data-i18n="footer_quicklinks">Quick Links</h6>
+        <ul>
+          <li><a href="#home" data-i18n="nav_home">Home</a></li>
+          <li><a href="#history" data-i18n="nav_history">History</a></li>
+          <li><a href="#festivals" data-i18n="nav_festivals">Festivals</a></li>
+          <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-6">
+        <h6 data-i18n="footer_usefullinks">Useful Links</h6>
+        <ul>
+          <li><a href="#pilgrim" data-i18n="footer_link_accom">Accommodation</a></li>
+          <li><a href="#pilgrim" data-i18n="footer_link_pilgrim">Pilgrim Information</a></li>
+          <li><a href="#news" data-i18n="footer_link_notice">Notices</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <h6 data-i18n="footer_connect">Stay Connected</h6>
+        <p class="small mb-1"><i class="bi bi-telephone-fill me-2"></i>8793351008</p>
+        <p class="small mb-1"><i class="bi bi-envelope-fill me-2"></i>info@palasiddhaswamimath.org</p>
+        <p class="small"><i class="bi bi-geo-alt-fill me-2"></i><span data-i18n="topbar_location">Sakharkherda, Buldhana</span></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom mt-4" data-i18n="footer_copyright">© Shri Palasiddha Swami Math. All Rights Reserved.</div>
+</footer>
+
+<!-- ============ Lightbox ============ -->
+<div class="lightbox-overlay" id="lightboxOverlay">
+  <button class="lightbox-close" aria-label="Close">&times;</button>
+  <div class="lightbox-box" id="lightboxContent"></div>
+</div>
+
+<!-- ============ Floating Buttons ============ -->
+<div class="donate-sticky" data-i18n="donate_btn">Donate</div>
+<div class="fab-stack">
+  <a href="https://wa.me/918793351008" target="_blank" rel="noopener" class="fab fab-whatsapp" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+  <a href="tel:+918793351008" class="fab fab-call" aria-label="Call"><i class="bi bi-telephone-fill"></i></a>
+  <button class="fab fab-top" id="scrollTopBtn" aria-label="Scroll to top"><i class="bi bi-arrow-up"></i></button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
